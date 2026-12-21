@@ -8,11 +8,13 @@
 <h3 align="center">Your PC, easy to use and ready to play.</h3>
 
 <p align="center">
-  A free operating system for your PC, at work and at play. Built on Arch Linux.
+  A free operating system for your PC, at home and at work. Built on Arch Linux.
 </p>
 
 <p align="center">
   <a href="https://miraeos.org"><strong>miraeos.org</strong></a> ·
+  <a href="https://miraeos.org/work/">For work</a> ·
+  <a href="https://miraeos.org/sponsors/">Sponsor MiraeOS</a> ·
   <a href="https://miraeos.org/support">Support</a> ·
   <a href="https://miraeos.org/bugs">Report a problem</a> ·
   <a href="https://miraeos.org/privacy">Privacy</a>
@@ -56,6 +58,24 @@ other games on one big-screen page.
   </tr>
 </table>
 
+## At home and at work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>At home</strong><br>
+      GamesHub for your games and controller, Phone Link for your texts and calls, the Store for
+      your apps, and Help that works offline. Family settings keep children's time and apps in check.
+    </td>
+    <td width="50%" valign="top">
+      <strong>At work</strong><br>
+      Device encryption if the laptop goes missing, Office files and PDFs that search looks inside,
+      mail and calendar, your company's WireGuard or OpenVPN connection, and VM Manager for the
+      Windows program you can't do without. <a href="https://miraeos.org/work/">MiraeOS for work</a>
+    </td>
+  </tr>
+</table>
+
 ### Nothing is sent without asking you
 
 No ads and no tracking. When an app crashes you see the report it would send, word for word, and
@@ -74,9 +94,17 @@ and device encryption protects your files if your PC is lost.
   Traditional).
 - **Free software**, under GPL 3.0 or later.
 
+## Sponsor MiraeOS
+
+MiraeOS is free, with no ads and no tracking, so sponsors pay for the work: testing PCs, the
+servers that send updates, and the time it takes to make each version steady. Companies can
+sponsor as a **Supporter**, **Partner** or **Founding partner**; Partners and Founding partners
+are shown here. Write to [sponsors@miraeos.org](mailto:sponsors@miraeos.org) or see
+[miraeos.org/sponsors](https://miraeos.org/sponsors/).
+
 ## Coming to your PC soon
 
 You'll need a USB stick of 16 GB or more. The installer can keep Windows and put MiraeOS next
 to it. Follow [miraeos.org](https://miraeos.org) for the first release.
 
-<sub>Contact: <a href="mailto:support@miraeos.org">support@miraeos.org</a> · Screenshots are taken from MiraeOS itself.</sub>
+<sub>Support: <a href="mailto:support@miraeos.org">support@miraeos.org</a> · Sponsors: <a href="mailto:sponsors@miraeos.org">sponsors@miraeos.org</a> · Screenshots are taken from MiraeOS itself.</sub>
